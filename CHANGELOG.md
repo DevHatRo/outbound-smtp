@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/DevHatRo/outbound-smtp/compare/v2.0.0...v2.0.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/go-acme/lego/v5 ([#10](https://github.com/DevHatRo/outbound-smtp/issues/10)) ([4256ff3](https://github.com/DevHatRo/outbound-smtp/commit/4256ff37ffdf236beaf6f301861f6817a875aeae))
+
 ## [2.0.0](https://github.com/DevHatRo/outbound-smtp/compare/v1.1.0...v2.0.0) (2026-11-25)
 
 
