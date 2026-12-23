@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.2](https://github.com/DevHatRo/outbound-smtp/compare/v2.0.1...v2.0.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump alpine from 3.24 to 3.25 in the docker-minor-patch group ([#15](https://github.com/DevHatRo/outbound-smtp/issues/15)) ([3117899](https://github.com/DevHatRo/outbound-smtp/commit/3117899249a21a485e752c905b510484889a9319))
+* **deps:** bump the go-minor-patch group across 1 directory with 9 updates ([#14](https://github.com/DevHatRo/outbound-smtp/issues/14)) ([85fcf05](https://github.com/DevHatRo/outbound-smtp/commit/85fcf05b3cab516d908052d7de83c12c6bb2ebd9))
+* **deps:** Go 1.27.5 and dependency updates ([#17](https://github.com/DevHatRo/outbound-smtp/issues/17)) ([51ec6ed](https://github.com/DevHatRo/outbound-smtp/commit/51ec6ede08bbec0775c987d74a2876212b2e150d))
+
 ## [2.0.1](https://github.com/DevHatRo/outbound-smtp/compare/v2.0.0...v2.0.1) (2026-12-02)
 
 
