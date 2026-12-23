@@ -14,7 +14,7 @@ RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache
     go build -trimpath -ldflags "-s -w -X main.version=${VERSION} -X main.commit=${COMMIT}" \
     -o /out/outbound-smtp ./cmd/outbound-smtp
 
-FROM alpine:3.24
+FROM alpine:3.25
 # ca-certificates: verify the smarthost certificate. tzdata: local time in logs if TZ is set.
 RUN apk add --no-cache ca-certificates tzdata \
     && adduser -D -H -u 10001 -s /sbin/nologin relay \
