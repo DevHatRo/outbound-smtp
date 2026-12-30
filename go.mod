@@ -3,7 +3,7 @@ module github.com/DevHatRo/outbound-smtp
 go 1.27.5
 
 require (
-	github.com/emersion/go-msgauth v0.7.2
+	github.com/emersion/go-msgauth v0.7.3
 	github.com/emersion/go-sasl v0.0.0-20241020182733-b788ff22d5a6
 	github.com/emersion/go-smtp v0.26.0
 	github.com/go-acme/lego/v5 v5.10.3
