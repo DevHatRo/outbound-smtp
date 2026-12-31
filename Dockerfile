@@ -16,7 +16,10 @@ RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache
 
 FROM alpine:3.25
 # ca-certificates: verify the smarthost certificate. tzdata: local time in logs if TZ is set.
-RUN apk add --no-cache ca-certificates tzdata \
+# apk upgrade: the base image lags behind the package repository; take the
+# busybox security fixes (busybox, busybox-binsh and ssl_client are one source package).
+RUN apk upgrade --no-cache busybox busybox-binsh ssl_client \
+    && apk add --no-cache ca-certificates tzdata \
     && adduser -D -H -u 10001 -s /sbin/nologin relay \
     && mkdir /data && chown relay:relay /data && chmod 700 /data
 COPY --from=build /out/outbound-smtp /usr/local/bin/outbound-smtp
