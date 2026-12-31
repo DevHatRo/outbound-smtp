@@ -18,8 +18,9 @@ FROM alpine:3.25
 # ca-certificates: verify the smarthost certificate. tzdata: local time in logs if TZ is set.
 # apk upgrade: the base image lags behind the package repository; take the
 # busybox security fixes (busybox, busybox-binsh and ssl_client are one source package).
+# ssl_client: the base image ships an older build; require the one with the security fixes.
 RUN apk upgrade --no-cache busybox busybox-binsh ssl_client \
-    && apk add --no-cache ca-certificates tzdata \
+    && apk add --no-cache ca-certificates tzdata 'ssl_client>=1.38.0-r13' \
     && adduser -D -H -u 10001 -s /sbin/nologin relay \
     && mkdir /data && chown relay:relay /data && chmod 700 /data
 COPY --from=build /out/outbound-smtp /usr/local/bin/outbound-smtp
