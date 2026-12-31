@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.3](https://github.com/DevHatRo/outbound-smtp/compare/v2.0.2...v2.0.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require ssl_client &gt;= 1.38.0-r13 in the runtime image ([75f36d5](https://github.com/DevHatRo/outbound-smtp/commit/75f36d57c54ae44a303b76432f56a22ed77e64ba))
+* **deps:** upgrade busybox packages in the runtime image ([9292f75](https://github.com/DevHatRo/outbound-smtp/commit/9292f75df070c790adb1c726ccc6bc8ffa3e761e))
+
 ## [2.0.2](https://github.com/DevHatRo/outbound-smtp/compare/v2.0.1...v2.0.2) (2026-12-23)
 
 
